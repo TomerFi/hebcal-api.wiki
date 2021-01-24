@@ -1,9 +1,8 @@
 # Request Builder
 
-- [Request builder](#request-builder)
-  - [Default query params](#default-query-params)
-  - [Adjustable optional query params](#adjustable-optional-query-params)
-  - [Adjustable mandatory query params](#adjustable-mandatory-query-params)
+- [Default query params](#default-query-params)
+- [Adjustable optional query params](#adjustable-optional-query-params)
+- [Adjustable mandatory query params](#adjustable-mandatory-query-params)
 
 ## Default query params
 
