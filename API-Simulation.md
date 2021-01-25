@@ -5,8 +5,8 @@ Our subject under test is Jerusalem, Israel (281184) on 01/01/2021.
 Retrieving the same information using HebCal's REST API and this library's Java API.
 
 - [REST API](#rest-api)
-  - [Http Request](#http-request]
-  - [Http Response](#http-response]
+  - [Http Request](#http-request)
+  - [Http Response](#http-response)
 - [Java API Equivalent](#java-api-equivalent)
   - [Fluent DSL request](#fluent-dsl-request)
   - [Deserialized into POJOs](#deserialized-into-pojos)
