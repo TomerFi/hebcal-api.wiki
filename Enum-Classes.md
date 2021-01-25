@@ -1,5 +1,7 @@
 # Enum Classes
 
+Enum classes used to categorize the request parameters and response objects.
+
 - [FlagStates](#flagstates)
 - [GeoTypes](#geotypes)
 - [OutputTypes](#outputtypes)
