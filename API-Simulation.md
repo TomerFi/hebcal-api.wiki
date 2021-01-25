@@ -1,25 +1,25 @@
 # API Simulation
 
-Our subject under test is Jerusalem, Israel (281184) on 01/01/2021.
+Our subject under test is *Jerusalem, Israel (281184) on 01/01/2021*.
 
-Retrieving the same information using HebCal's REST API and this library's Java API.
+This simulation will retrieve the same information using both HebCal's REST API and this library's Java API.
 
 - [REST API](#rest-api)
-  - [Http Request](#http-request)
-  - [Http Response](#http-response)
-- [Java API Equivalent](#java-api-equivalent)
+  - [Http request](#http-request)
+  - [Http response body](#http-response)
+- [Java API equivalent](#java-api-equivalent)
   - [Fluent DSL request](#fluent-dsl-request)
   - [Deserialized response POJOs](#deserialized-response-pojos)
 
 ## REST API
 
-### Http Request
+### Http request
 
 ```text
 https://www.hebcal.com/shabbat/?geo=geoname&a=off&b=18&gy=2021&leyning=off&cfg=json&geonameid=281184&gm=01&m=50&gd=01
 ```
 
-### Http Response
+### Http response body
 
 ```json
 {
@@ -63,7 +63,7 @@ https://www.hebcal.com/shabbat/?geo=geoname&a=off&b=18&gy=2021&leyning=off&cfg=j
 }
 ```
 
-## Java API Equivalent
+## Java API equivalent
 
 ### Fluent DSL request
 
@@ -75,8 +75,7 @@ Request.builder().forGeoId(281184).withDate(LocalDate.of(2021, 1, 1)).build();
 
 ```java
 assertThat(response) // Response.class
-    .titleIs("Hebcal Jerusalem January 2021")
-    .dateIs("2021-01-24T23:40:26.947Z");
+    .titleIs("Hebcal Jerusalem January 2021");
 
 assertThat(response.location()) // ResponseLocation.class
     .admin1Is("Jerusalem")
