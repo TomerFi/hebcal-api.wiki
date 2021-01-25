@@ -5,7 +5,7 @@
 Instead of:
 
 ```java
-// used the default https://www.hebcal.com/shabbat/ endpoint
+// uses the default https://www.hebcal.com/shabbat/ endpoint
 var shabbatApi = ServiceLoader.load(ShabbatAPI.class).findFirst().get();
 ```
 
