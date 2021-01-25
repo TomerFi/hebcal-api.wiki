@@ -18,6 +18,7 @@ public enum FlagStates {
 
 ## GeoTypes
 
+```java
 public enum GeoTypes {
   CITY("city"),
   GEO_NAME("geoname"),
@@ -25,6 +26,7 @@ public enum GeoTypes {
   ZIP("zip");
   ...
 }
+```
 
 ## OutputTypes
 
