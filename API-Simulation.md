@@ -9,7 +9,7 @@ Retrieving the same information using HebCal's REST API and this library's Java 
   - [Http Response](#http-response)
 - [Java API Equivalent](#java-api-equivalent)
   - [Fluent DSL request](#fluent-dsl-request)
-  - [Deserialized into POJOs](#deserialized-into-pojos)
+  - [Deserialized response POJOs](#deserialized-response-pojos)
 
 ## REST API
 
@@ -71,7 +71,7 @@ https://www.hebcal.com/shabbat/?geo=geoname&a=off&b=18&gy=2021&leyning=off&cfg=j
 Request.builder().forGeoId(281184).withDate(LocalDate.of(2021, 1, 1)).build();
 ```
 
-### Deserialized into POJOs
+### Deserialized response POJOs
 
 ```java
 assertThat(response) // Response.class
