@@ -2,13 +2,13 @@
 
 Enum classes used to categorize the request parameters and response objects.
 
-- [FlagStates](#flagstates)
-- [GeoTypes](#geotypes)
-- [OutputTypes](#outputtypes)
-- [ParamKeys](#paramkeys)
-- [ItemCategories](#itemcategories)
+- [FlagState](#flagstate)
+- [GeoType](#geotype)
+- [OutputType](#outputtype)
+- [ParamKey](#paramkey)
+- [ItemCategorie](#itemcategorie)
 
-## FlagStates
+## FlagState
 
 ```java
 public enum FlagStates {
@@ -18,7 +18,7 @@ public enum FlagStates {
 }
 ```
 
-## GeoTypes
+## GeoType
 
 ```java
 public enum GeoTypes {
@@ -30,7 +30,7 @@ public enum GeoTypes {
 }
 ```
 
-## OutputTypes
+## OutputType
 
 ```java
 public enum OutputTypes {
@@ -40,7 +40,7 @@ public enum OutputTypes {
 }
 ```
 
-## ParamKeys
+## ParamKey
 
 ```java
 public enum ParamKeys {
@@ -63,7 +63,7 @@ public enum ParamKeys {
 }
 ```
 
-## ItemCategories
+## ItemCategorie
 
 ```java
 public enum ItemCategories {
