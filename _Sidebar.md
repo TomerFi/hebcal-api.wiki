@@ -4,4 +4,5 @@
 - [Enum Classes](enum-classes)
 - [Request Builder](request-builder)
 - [Response Objects](response-objects)
+- [Tools and Utilities](tools-and-utilities)
 - [Tips and Tricks](tips-and-tricks)
