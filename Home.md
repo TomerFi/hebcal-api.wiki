@@ -10,6 +10,6 @@ This library offers:
 
 - A fluent DSL for constructing requests.
 - Handling of the asynchronous programming overhead.
-- Deserialization of the JSON response into POJOs.
+- Deserialization of the JSON response into beans.
 
 ** This repository has no direct relations with [HebCal](https://www.hebcal.com/).
