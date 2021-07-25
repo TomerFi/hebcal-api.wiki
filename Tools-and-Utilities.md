@@ -2,7 +2,7 @@
 
 ## Comparators
 
-Comparator function used for sorting.
+Comparator functions used for sorting, located in [Comparators](https://github.com/TomerFi/hebcal-api/blob/master/src/main/java/info/tomfi/hebcal/shabbat/tools/Comparators.java).
 
 ### byItemDate
 
@@ -14,30 +14,83 @@ public static Comparator<? super ResponseItem> byItemDate() {
   }
 ```
 
-## Item Extractors
+## Helpers
 
-Helper methods used for extracting ResponeItem object from a Response object.
+Helper methods to aid working with responses.
 
 ### extractAndSort
 
-Extract items by a given category from a given list and sort by a given comparator (hint: `byItemDate`).
+Sort using the given comparator (hint: `byItemDate`),
+all the response items in the given response matching the given categories.
 
 ```java
-public static List<ResponseItem> extractAndSort(
+public static List<ResponseItem> matchAndSort(
       final List<ResponseItem> items,
-      final Comparator<? super ResponseItem> sorter,
+      final Comparator<? super ResponseItem> comparator,
       final ItemCategory... categories) {
     ...
   }
 ```
 
-### extractByDate
+### getFirstByDate
 
-Extract an item from a given list matching a given date and category.
+Get the first occurrence of an item matching the given category local date.
 
 ```java
 public static Optional<ResponseItem> extractByDate(
       final List<ResponseItem> items, final LocalDate shabbatDate, final ItemCategory category) {
     ...
   }
+```
+
+### getFirstItemOf
+
+Get the first occurrence of an item from a given response matching the given category.
+
+```java
+public static Optional<ResponseItem> getFirstItemOf(
+    final Response response, final ItemCategory category) {
+  ...
+}
+```
+
+### getCandlesItem
+
+Get the first occurrence of the Candles item from a given response.
+
+```java
+public static Optional<ResponseItem> getCandlesItem(final Response response) {
+  ...
+}
+```
+
+### getHavdalaItem
+
+Get the first occurrence of the Havdalah item from a given response.
+
+```java
+public static Optional<ResponseItem> getHavdalaItem(final Response response) {
+  ...
+}
+```
+
+### getShabbatStart
+
+Get the Shabbat start time from a given response.
+
+```java
+public static OffsetDateTime getShabbatStart(final Response response) {
+  ...
+}
+```
+
+
+### getShabbatEnd
+
+Get the Shabbat end time from a given response.
+
+```java
+public static OffsetDateTime getShabbatEnd(final Response response) {
+  ...
+}
 ```
