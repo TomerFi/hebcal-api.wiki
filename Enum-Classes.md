@@ -6,7 +6,7 @@ Enum classes used to categorize the request parameters and response objects.
 - [GeoType](#geotype)
 - [OutputType](#outputtype)
 - [ParamKey](#paramkey)
-- [ItemCategorie](#itemcategorie)
+- [ItemCategories](#itemcategories)
 
 ## FlagState
 
@@ -63,7 +63,7 @@ public enum ParamKeys {
 }
 ```
 
-## ItemCategorie
+## ItemCategories
 
 ```java
 public enum ItemCategories {
