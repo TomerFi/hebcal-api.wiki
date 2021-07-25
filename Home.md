@@ -11,5 +11,6 @@ This library offers:
 - A fluent DSL for constructing requests.
 - Handling of the asynchronous programming overhead.
 - Deserialization of the JSON response into beans.
+- Fast and simple cli script using [JBang](https://www.jbang.dev/).
 
 ** This repository has no direct relations with [HebCal](https://www.hebcal.com/).
