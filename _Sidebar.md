@@ -1,5 +1,6 @@
 - [Home](home)
-- [Usage](usage)
+- [JBang Usage](jbang-usage)
+- [API Usage](api-usage)
 - [API Simulation](api-Simulation)
 - [Enum Classes](enum-classes)
 - [Request Builder](request-builder)
