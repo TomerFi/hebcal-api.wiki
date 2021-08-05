@@ -18,14 +18,14 @@ public static Comparator<? super ResponseItem> byItemDate() {
 
 Helper methods to aid working with responses.
 
-### extractAndSort
+### matchAndSort
 
 Sort using the given comparator (hint: `byItemDate`),
 all the response items in the given response matching the given categories.
 
 ```java
 public static List<ResponseItem> matchAndSort(
-      final List<ResponseItem> items,
+      final Response response,
       final Comparator<? super ResponseItem> comparator,
       final ItemCategory... categories) {
     ...
@@ -37,8 +37,13 @@ public static List<ResponseItem> matchAndSort(
 Get the first occurrence of an item matching the given category local date.
 
 ```java
-public static Optional<ResponseItem> extractByDate(
-      final List<ResponseItem> items, final LocalDate shabbatDate, final ItemCategory category) {
+public static Optional<ResponseItem> getFirstByDate(
+      final Response response, final LocalDate localDate, final ItemCategory category {
+    ...
+  }
+
+public static Optional<ResponseItem> getFirstByDate(
+      final List<ResponseItem> items, final LocalDate localDate, final ItemCategory category) {
     ...
   }
 ```
